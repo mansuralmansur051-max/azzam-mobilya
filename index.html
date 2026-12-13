@@ -1,1 +1,559 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Azzam Mobilya - خزائن مطبخ، خزائن ملابس، خزن تخزين وطاولات تلفاز">
+<title>Azzam Mobilya | الخزن وطاولات التلفاز</title>
+<style>
+:root{--ink:#211b17;--brown:#8d6242;--gold:#c49a70;--cream:#f7f4ef;--paper:#fff;--muted:#766e67;--line:#e9e1d8;--shadow:0 18px 50px #2b21151a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button{cursor:pointer}.container{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#211b17f2;color:white;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff18}
+.navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:1.45rem;font-weight:800;letter-spacing:.3px;white-space:nowrap}.brand span{color:var(--gold)}nav{display:flex;align-items:center;gap:25px}nav a{font-size:.94rem;color:#eee8e1;transition:.2s}nav a:hover{color:var(--gold)}.nav-actions{display:flex;align-items:center;gap:10px}.language{background:#ffffff12;color:#fff;border:1px solid #ffffff38;border-radius:9px;padding:9px 12px}.language option{color:#211b17;background:#fff}.menu-btn{display:none;background:transparent;color:white;border:0;font-size:1.5rem}
+.hero{min-height:560px;display:grid;align-items:center;color:white;background:linear-gradient(90deg,#17120fdc,#17120f66),url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-content{max-width:650px;padding:95px 0}.eyebrow{color:#e4c39f;letter-spacing:2px;font-size:.8rem;font-weight:700}.hero h1{font-size:clamp(2.3rem,5vw,4.3rem);line-height:1.15;margin:15px 0}.hero p{font-size:1.08rem;color:#eee5dc;max-width:560px;margin-bottom:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:8px;padding:12px 22px;background:var(--brown);color:white;font-weight:700;transition:.2s}.btn:hover{background:#704a30;transform:translateY(-2px)}.btn-outline{background:transparent;border:1px solid #ffffff9c;margin-inline-start:10px}.btn-outline:hover{background:#ffffff18}.btn-secondary{background:#211b17;color:#fff}.btn-secondary:hover{background:#382e27}
+section{padding:78px 0}.section-head{text-align:center;margin-bottom:38px}.section-head .eyebrow{color:var(--brown)}.section-head h2{font-size:clamp(1.8rem,3vw,2.6rem);margin:5px 0;color:var(--ink)}.section-head p{margin:0;color:var(--muted)}
+.category-grid,.product-grid,.features{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.category-card,.product-card,.panel{background:var(--paper);border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 7px 25px #2b211508}
+.category-card{position:relative;min-height:250px}.category-card img{width:100%;height:250px;object-fit:cover;display:block;transition:transform .5s}.category-card:hover img{transform:scale(1.05)}.category-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#17120fc9)}.category-card h3{position:absolute;z-index:1;bottom:15px;inset-inline-start:18px;color:white;font-size:1.18rem;margin:0}
+.product-grid{grid-template-columns:repeat(2,1fr)}.product-card{padding-bottom:20px}.product-image{position:relative;height:270px;background:#e8dfd5}.product-image img{width:100%;height:100%;object-fit:cover;display:block}.image-edit{position:absolute;bottom:12px;inset-inline-end:12px;background:#211b17e0;color:white;border:0;border-radius:7px;padding:7px 11px;font-size:.82rem}.product-info{padding:18px 18px 0}.product-info h3{margin:0 0 7px}.product-info p{color:var(--muted);font-size:.94rem;margin:0 0 14px}.tag{display:inline-block;background:#f4eee7;color:#765338;border-radius:20px;padding:4px 11px;font-size:.78rem;margin-bottom:8px}
+.about{background:#eee7de}.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about-layout img{width:100%;height:390px;object-fit:cover;border-radius:16px;box-shadow:var(--shadow)}.about-copy h2{font-size:2.2rem;margin:8px 0}.about-copy p{color:var(--muted)}
+.features{grid-template-columns:repeat(3,1fr)}.feature{padding:25px;text-align:center}.feature-icon{font-size:2rem;color:var(--brown)}.feature h3{margin:8px 0}.feature p{color:var(--muted);margin:0}
+.contact-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:25px;align-items:stretch}.contact-info{background:var(--ink);color:white;padding:32px;border-radius:15px}.contact-info p{color:#d2c8bf}.contact-item{padding:13px 0;border-bottom:1px solid #ffffff20;word-break:break-word}.contact-form{padding:30px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:.9rem;font-weight:650}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:8px;padding:12px;background:#fff;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold)}.form-note{color:var(--muted);font-size:.84rem}
+.rating-wrap{max-width:780px;margin:auto;padding:32px;text-align:center}.stars{display:flex;justify-content:center;gap:8px;margin:15px 0}.star{font-size:2.2rem;color:#d8cec2;background:none;border:0;padding:0;transition:.15s}.star.active,.star:hover{color:#d39a36}.rating-wrap textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:12px;margin:10px 0}
+.rating-summary{margin-top:20px;padding:18px;border-radius:12px;background:#faf7f3;border:1px solid var(--line);text-align:start}.summary-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.summary-score{font-size:1.25rem;font-weight:800;color:var(--brown)}.last-result{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:18px;text-align:start}.review{background:#faf7f3;border:1px solid var(--line);padding:15px;border-radius:10px}.review .review-stars{color:#c18b32}.review p{margin:8px 0;color:var(--ink)}
+footer{background:#211b17;color:#ddd;padding:30px 0;text-align:center}footer p{margin:5px}
+.whatsapp{position:fixed;bottom:22px;inset-inline-end:22px;z-index:30;background:#20b96b;color:#fff;border-radius:50px;padding:13px 18px;font-weight:800;box-shadow:var(--shadow)}
+.toast{position:fixed;bottom:85px;inset-inline-start:20px;background:#211b17;color:#fff;padding:12px 18px;border-radius:8px;display:none;z-index:40;max-width:340px}
+@media(max-width:950px){.category-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:850px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#211b17;padding:20px;flex-direction:column;align-items:stretch;gap:14px}nav.open{display:flex}.menu-btn{display:block}.product-grid{grid-template-columns:1fr}.about-layout,.contact-layout{grid-template-columns:1fr}.about-layout img{height:300px}}
+@media(max-width:560px){.navbar{min-height:68px}.brand{font-size:1.2rem}.hero{min-height:500px}.hero-content{padding:75px 0}.hero h1{font-size:2.35rem}.hero .btn{margin:5px 0}.category-grid,.features,.reviews{grid-template-columns:1fr}.category-card,.category-card img{height:220px;min-height:220px}.product-image{height:240px}section{padding:60px 0}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.contact-form,.contact-info,.rating-wrap{padding:22px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container navbar">
+  <a class="brand" href="#home">Azzam <span>Mobilya</span></a>
+  <nav id="nav">
+   <a href="#categories" data-i18n="navCategories">الأقسام</a>
+   <a href="#products" data-i18n="navProducts">المنتجات</a>
+   <a href="#about" data-i18n="navAbout">من نحن</a>
+   <a href="#contact" data-i18n="navContact">تواصل معنا</a>
+   <a href="#rating" data-i18n="navRating">تقييم الخدمة</a>
+  </nav>
+  <div class="nav-actions">
+   <select class="language" id="language" aria-label="Language">
+    <option value="ar">العربية</option>
+    <option value="en">English</option>
+    <option value="tr">Türkçe</option>
+   </select>
+   <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+ </div>
+</header>
 
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow" data-i18n="heroEyebrow">خزن وتنظيم عملي وأنيق</div>
+   <h1 data-i18n="heroTitle">خزائن المطابخ والملابس والتخزين وطاولات التلفاز</h1>
+   <p data-i18n="heroText">تشكيلة من خزائن المطابخ وخزائن الملابس وخزائن التخزين وطاولات التلفاز بتصاميم عملية وأنيقة. نقدم خدماتنا في جميع أنحاء إسطنبول.</p>
+   <a class="btn" href="#products" data-i18n="explore">استكشف المنتجات</a>
+   <a class="btn btn-outline" href="#contact" data-i18n="contactUs">تواصل معنا</a>
+  </div>
+ </div>
+</section>
+
+<section id="categories">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow" data-i18n="collection">تشكيلتنا</div>
+   <h2 data-i18n="categoriesTitle">تسوق حسب القسم</h2>
+   <p data-i18n="categoriesText">أقسامنا المتخصصة لتنظيم منزلك بأناقة</p>
+  </div>
+  <div class="category-grid">
+   <a class="category-card" href="#products" onclick="selectSubject('kitchen')">
+    <img id="cat-img-kitchen" src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85" alt="Kitchen cabinets">
+    <h3 data-i18n="catKitchen">خزائن مطبخ</h3>
+   </a>
+   <a class="category-card" href="#products" onclick="selectSubject('wardrobe')">
+    <img id="cat-img-wardrobe" src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=900&q=85" alt="Wardrobes">
+    <h3 data-i18n="catWardrobe">خزائن ملابس</h3>
+   </a>
+   <a class="category-card" href="#products" onclick="selectSubject('storage')">
+    <img id="cat-img-storage" src="https://images.unsplash.com/photo-1588854337236-6889d631faa8?auto=format&fit=crop&w=900&q=85" alt="Storage cabinets">
+    <h3 data-i18n="catStorage">خزائن تخزين</h3>
+   </a>
+   <a class="category-card" href="#products" onclick="selectSubject('tv')">
+    <img id="cat-img-tv" src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=85" alt="TV table">
+    <h3 data-i18n="catTv">طاولة تلفاز</h3>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section id="products" style="background:#fff">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow" data-i18n="curated">اختياراتنا</div>
+   <h2 data-i18n="productsTitle">منتجات الخزن وطاولات التلفاز</h2>
+   <p data-i18n="productsText">يمكنك تغيير صور المنتجات مباشرة من زر تعديل الصورة أو استبدال روابط الصور في الكود عند الرفع على GitHub</p>
+  </div>
+  <div class="product-grid">
+   <article class="product-card">
+    <div class="product-image">
+     <img id="img-kitchen" src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=85" alt="Kitchen cabinets">
+     <button class="image-edit" type="button" onclick="changeImage('kitchen')" data-i18n="changeImage">تغيير الصورة</button>
+     <input hidden type="file" accept="image/*" id="file-kitchen" onchange="previewImage(event,'kitchen')">
+    </div>
+    <div class="product-info">
+     <span class="tag" data-i18n="catKitchen">خزائن مطبخ</span>
+     <h3 data-i18n="kitchenName">خزائن مطبخ عصرية</h3>
+     <p data-i18n="kitchenDesc">تصميم عملي لتنظيم الأواني والأدوات اليومية بمساحات مدروسة وخامات متينة.</p>
+     <a href="#contact" class="btn" onclick="selectSubject('kitchen')" data-i18n="askPrice">اطلب عرض سعر</a>
+    </div>
+   </article>
+
+   <article class="product-card">
+    <div class="product-image">
+     <img id="img-wardrobe" src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85" alt="Wardrobes">
+     <button class="image-edit" type="button" onclick="changeImage('wardrobe')" data-i18n="changeImage">تغيير الصورة</button>
+     <input hidden type="file" accept="image/*" id="file-wardrobe" onchange="previewImage(event,'wardrobe')">
+    </div>
+    <div class="product-info">
+     <span class="tag" data-i18n="catWardrobe">خزائن ملابس</span>
+     <h3 data-i18n="wardrobeName">خزائن ملابس واسعة</h3>
+     <p data-i18n="wardrobeDesc">تقسيمات داخلية مريحة للأرفف والتعليق تناسب غرف النوم وتمنح ترتيباً مثالياً.</p>
+     <a href="#contact" class="btn" onclick="selectSubject('wardrobe')" data-i18n="askPrice">اطلب عرض سعر</a>
+    </div>
+   </article>
+
+   <article class="product-card">
+    <div class="product-image">
+     <img id="img-storage" src="https://images.unsplash.com/photo-1588854337236-6889d631faa8?auto=format&fit=crop&w=1000&q=85" alt="Storage cabinets">
+     <button class="image-edit" type="button" onclick="changeImage('storage')" data-i18n="changeImage">تغيير الصورة</button>
+     <input hidden type="file" accept="image/*" id="file-storage" onchange="previewImage(event,'storage')">
+    </div>
+    <div class="product-info">
+     <span class="tag" data-i18n="catStorage">خزائن تخزين</span>
+     <h3 data-i18n="storageName">خزائن تخزين متعددة الأغراض</h3>
+     <p data-i18n="storageDesc">خزائن مخصصة لحفظ الأغراض والملفات والمستلزمات المنزلية بشكل منظم ومرتب.</p>
+     <a href="#contact" class="btn" onclick="selectSubject('storage')" data-i18n="askPrice">اطلب عرض سعر</a>
+    </div>
+   </article>
+
+   <article class="product-card">
+    <div class="product-image">
+     <img id="img-tv" src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1000&q=85" alt="TV table">
+     <button class="image-edit" type="button" onclick="changeImage('tv')" data-i18n="changeImage">تغيير الصورة</button>
+     <input hidden type="file" accept="image/*" id="file-tv" onchange="previewImage(event,'tv')">
+    </div>
+    <div class="product-info">
+     <span class="tag" data-i18n="catTv">طاولة تلفاز</span>
+     <h3 data-i18n="tvName">طاولة تلفاز مودرن</h3>
+     <p data-i18n="tvDesc">تصميم أنيق يحمل التلفاز ويوفر أدراجاً ومساحات لأجهزة الاستقبال والملحقات.</p>
+     <a href="#contact" class="btn" onclick="selectSubject('tv')" data-i18n="askPrice">اطلب عرض سعر</a>
+    </div>
+   </article>
+  </div>
+  <p class="form-note" style="text-align:center;margin-top:18px" data-i18n="imageNote">ملاحظة: الصور التي تغيّرها من المتصفح تُحفظ على جهازك محلياً، ولجعل صورك الجديدة تظهر للجميع على GitHub ضع صورك في مجلد داخل المستودع وحدّث روابط الصور في الكود.</p>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="container about-layout">
+  <div class="about-copy">
+   <div class="eyebrow" data-i18n="ourStory">قصتنا</div>
+   <h2 data-i18n="aboutTitle">تنظيم عملي يدوم طويلاً</h2>
+   <p data-i18n="aboutText">في Azzam Mobilya نقدم حلولاً منزلية تشمل خزائن المطابخ وخزائن الملابس وخزائن التخزين وطاولات التلفاز بتصاميم عملية. مقرنا في إكيتلي، ونخدم جميع أنحاء إسطنبول.</p>
+   <a href="#contact" class="btn" data-i18n="talkToUs">تحدث معنا</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=85" alt="Storage and kitchen design">
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow" data-i18n="whyUs">لماذا نحن</div>
+   <h2 data-i18n="serviceTitle">تجربة تهتم بالتفاصيل</h2>
+  </div>
+  <div class="features">
+   <div class="feature"><div class="feature-icon">✦</div><h3 data-i18n="quality">خامات عملية</h3><p data-i18n="qualityText">اهتمام بجودة الألواح والمفصلات وسهولة الاستخدام.</p></div>
+   <div class="feature"><div class="feature-icon">◇</div><h3 data-i18n="design">تنظيم ذكي</h3><p data-i18n="designText">تصاميم تساعد على استغلال المساحات في المنزل.</p></div>
+   <div class="feature"><div class="feature-icon">♡</div><h3 data-i18n="support">متابعة وشكاوى</h3><p data-i18n="supportText">نستقبل الاستفسارات والطلبات والشكاوى من جميع أنحاء إسطنبول.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact" style="background:#fff">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow" data-i18n="hereForYou">نحن هنا لمساعدتك</div>
+   <h2 data-i18n="contactTitle">تواصل معنا وخدمة العملاء</h2>
+   <p data-i18n="contactText">أرسل طلبك أو استفسارك أو شكواك وسنتواصل معك</p>
+  </div>
+  <div class="contact-layout">
+   <div class="contact-info">
+    <h2 data-i18n="customerService">بيانات التواصل والشكاوى</h2>
+    <p data-i18n="customerText">مقرنا في إكيتلي، إسطنبول، ونستقبل الطلبات والاستفسارات من جميع أنحاء إسطنبول.</p>
+    <div class="contact-item">✉ <span data-i18n="emailLabel">البريد الإلكتروني:</span> <strong>mansur.yos.2020@gmail.com</strong></div>
+    <div class="contact-item">💬 <span data-i18n="whatsappLabel">واتساب:</span> <strong dir="ltr">+905350723845</strong></div>
+    <div class="contact-item">☎ <span data-i18n="complaintLabel">رقم الشكاوى:</span> <strong dir="ltr">+905318243143</strong></div>
+    <div class="contact-item">⌖ <span data-i18n="addressLabel">العنوان:</span> <strong data-i18n="addressValue">أكيتلي، إسطنبول، تركيا</strong></div>
+     <div class="contact-item">📍 <span data-i18n="serviceAreaLabel">نطاق الخدمة:</span> <strong data-i18n="serviceAreaValue">جميع أنحاء إسطنبول</strong></div>
+   </div>
+
+   <form class="panel contact-form" id="contactForm">
+    <div class="form-grid">
+     <div class="field"><label for="custName" data-i18n="fullName">الاسم الكامل</label><input id="custName" required data-placeholder="namePlaceholder" placeholder="الاسم"></div>
+     <div class="field"><label for="custPhone" data-i18n="yourPhone">رقم الهاتف</label><input id="custPhone" type="tel" required placeholder="+90..."></div>
+     <div class="field full">
+      <label for="custItem" data-i18n="subject">موضوع الاستفسار</label>
+      <select id="custItem">
+       <option value="kitchen" data-i18n="catKitchen">خزائن مطبخ</option>
+       <option value="wardrobe" data-i18n="catWardrobe">خزائن ملابس</option>
+       <option value="storage" data-i18n="catStorage">خزائن تخزين</option>
+       <option value="tv" data-i18n="catTv">طاولة تلفاز</option>
+       <option value="complaint" data-i18n="complaintOption">شكوى</option>
+       <option value="support" data-i18n="support">متابعة وشكاوى</option>
+      </select>
+     </div>
+     <div class="field full"><label for="custMsg" data-i18n="message">رسالتك</label><textarea id="custMsg" rows="4" data-placeholder="msgPlaceholder" placeholder="اكتب تفاصيل طلبك أو ملاحظتك..."></textarea></div>
+     <div class="field full">
+      <button class="btn" type="submit" data-i18n="sendWhatsApp">إرسال عبر واتساب</button>
+      <span class="form-note" data-i18n="whatsappNote">سيتم فتح واتساب مباشرة على الرقم +905350723845 برسالة جاهزة.</span>
+     </div>
+    </div>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section id="rating">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow" data-i18n="yourOpinion">رأيك يهمنا</div>
+   <h2 data-i18n="ratingTitle">قيّم تجربتك معنا</h2>
+   <p data-i18n="ratingText">عند إرسال التقييم ستظهر النتيجة مباشرة هنا ويمكنك أيضاً إرسال ملخصها عبر واتساب</p>
+  </div>
+  <div class="panel rating-wrap">
+   <h3 data-i18n="howRate">كيف تقيّم الخدمة؟</h3>
+   <div class="stars" role="radiogroup" aria-label="Rating">
+    <button class="star" type="button" data-value="1" aria-label="1 star">★</button>
+    <button class="star" type="button" data-value="2" aria-label="2 stars">★</button>
+    <button class="star" type="button" data-value="3" aria-label="3 stars">★</button>
+    <button class="star" type="button" data-value="4" aria-label="4 stars">★</button>
+    <button class="star" type="button" data-value="5" aria-label="5 stars">★</button>
+   </div>
+   <textarea id="ratingComment" rows="3" data-placeholder="ratingPlaceholder" placeholder="اكتب ملاحظاتك (اختياري)..."></textarea>
+   <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px">
+    <button class="btn" id="submitRating" type="button" data-i18n="submitRating">إرسال التقييم</button>
+    <button class="btn btn-secondary" id="sendRatingWhatsapp" type="button" data-i18n="sendRatingWa">إرسال النتيجة لواتساب</button>
+   </div>
+
+   <div class="rating-summary" id="ratingSummary">
+    <div class="summary-top">
+     <span class="summary-score" id="avgScore">0.0 / 5</span>
+     <span id="totalCount">عدد التقييمات: 0</span>
+    </div>
+    <div id="lastResult" class="last-result" data-i18n="noRatingYet">لم يتم تسجيل تقييم بعد. اختر النجوم واضغط إرسال التقييم لعرض النتيجة.</div>
+   </div>
+
+   <p class="form-note" data-i18n="ratingNote">ملاحظة: لأن GitHub Pages موقع ثابت (Static)، تُحفظ التقييمات في متصفح الزائر (localStorage) وتظهر فوراً على الصفحة، ولجمع تقييمات جميع الزوار من كل الأجهزة في مكان مركزي يُفضّل ربط نموذج أو قاعدة بيانات.</p>
+   <div class="reviews" id="reviews"></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <p><strong>Azzam Mobilya</strong></p>
+  <p>mansur.yos.2020@gmail.com | WhatsApp: +905350723845 | <span data-i18n="complaintShort">الشكاوى</span>: +905318243143</p>
+  <p>© <span id="year"></span> Azzam Mobilya. <span data-i18n="rights">جميع الحقوق محفوظة.</span></p>
+ </div>
+</footer>
+
+<a class="whatsapp" id="quickWhatsapp" href="https://wa.me/905350723845" target="_blank" rel="noopener">WhatsApp</a>
+<div class="toast" id="toast"></div>
+
+<script>
+const WHATSAPP_NUMBER="905350723845";
+const EMAIL_ADDRESS="mansur.yos.2020@gmail.com";
+const COMPLAINT_NUMBER="+905318243143";
+
+const translations={
+ar:{
+pageTitle:"Azzam Mobilya | الخزن وطاولات التلفاز",
+dir:"rtl",navCategories:"الأقسام",navProducts:"المنتجات",navAbout:"من نحن",navContact:"تواصل معنا",navRating:"تقييم الخدمة",
+heroEyebrow:"خزن وتنظيم عملي وأنيق",heroTitle:"خزائن المطابخ والملابس والتخزين وطاولات التلفاز",
+heroText:"تشكيلة من خزائن المطابخ وخزائن الملابس وخزائن التخزين وطاولات التلفاز بتصاميم عملية وأنيقة. نقدم خدماتنا في جميع أنحاء إسطنبول.",
+explore:"استكشف المنتجات",contactUs:"تواصل معنا",collection:"تشكيلتنا",categoriesTitle:"تسوق حسب القسم",
+categoriesText:"أقسامنا المتخصصة لتنظيم منزلك بأناقة",
+catKitchen:"خزائن مطبخ",catWardrobe:"خزائن ملابس",catStorage:"خزائن تخزين",catTv:"طاولة تلفاز",
+curated:"اختياراتنا",productsTitle:"منتجات الخزن وطاولات التلفاز",
+productsText:"يمكنك تغيير صور المنتجات مباشرة من زر تعديل الصورة أو استبدال روابط الصور في الكود عند الرفع على GitHub",
+changeImage:"تغيير الصورة",
+kitchenName:"خزائن مطبخ عصرية",kitchenDesc:"تصميم عملي لتنظيم الأواني والأدوات اليومية بمساحات مدروسة وخامات متينة.",
+wardrobeName:"خزائن ملابس واسعة",wardrobeDesc:"تقسيمات داخلية مريحة للأرفف والتعليق تناسب غرف النوم وتمنح ترتيباً مثالياً.",
+storageName:"خزائن تخزين متعددة الأغراض",storageDesc:"خزائن مخصصة لحفظ الأغراض والملفات والمستلزمات المنزلية بشكل منظم ومرتب.",
+tvName:"طاولة تلفاز مودرن",tvDesc:"تصميم أنيق يحمل التلفاز ويوفر أدراجاً ومساحات لأجهزة الاستقبال والملحقات.",
+askPrice:"اطلب عرض سعر",
+imageNote:"ملاحظة: الصور التي تغيّرها من المتصفح تُحفظ على جهازك محلياً، ولجعل صورك الجديدة تظهر للجميع على GitHub ضع صورك في مجلد داخل المستودع وحدّث روابط الصور في الكود.",
+ourStory:"قصتنا",aboutTitle:"تنظيم عملي يدوم طويلاً",
+aboutText:"في Azzam Mobilya نقدم حلولاً منزلية تشمل خزائن المطابخ وخزائن الملابس وخزائن التخزين وطاولات التلفاز بتصاميم عملية. مقرنا في إكيتلي، ونخدم جميع أنحاء إسطنبول.",
+talkToUs:"تحدث معنا",whyUs:"لماذا نحن",serviceTitle:"تجربة تهتم بالتفاصيل",
+quality:"خامات عملية",qualityText:"اهتمام بجودة الألواح والمفصلات وسهولة الاستخدام.",
+design:"تنظيم ذكي",designText:"تصاميم تساعد على استغلال المساحات في المنزل.",
+support:"متابعة وشكاوى",supportText:"نستقبل الاستفسارات والطلبات والشكاوى من جميع أنحاء إسطنبول.",
+hereForYou:"نحن هنا لمساعدتك",contactTitle:"تواصل معنا وخدمة العملاء",
+contactText:"أرسل طلبك أو استفسارك أو شكواك وسنتواصل معك",
+customerService:"بيانات التواصل والشكاوى",customerText:"مقرنا في إكيتلي، إسطنبول، ونستقبل الطلبات والاستفسارات من جميع أنحاء إسطنبول.",
+emailLabel:"البريد الإلكتروني:",whatsappLabel:"واتساب:",complaintLabel:"رقم الشكاوى:",addressLabel:"العنوان:",addressValue:"أكيتلي، إسطنبول، تركيا",serviceAreaLabel:"نطاق الخدمة:",serviceAreaValue:"جميع أنحاء إسطنبول",
+fullName:"الاسم الكامل",namePlaceholder:"الاسم",yourPhone:"رقم الهاتف",subject:"موضوع الاستفسار",complaintOption:"شكوى",message:"رسالتك",msgPlaceholder:"اكتب تفاصيل طلبك أو ملاحظتك...",
+sendWhatsApp:"إرسال عبر واتساب",whatsappNote:"سيتم فتح واتساب مباشرة على الرقم +905350723845 برسالة جاهزة.",
+yourOpinion:"رأيك يهمنا",ratingTitle:"قيّم تجربتك معنا",
+ratingText:"عند إرسال التقييم ستظهر النتيجة مباشرة هنا ويمكنك أيضاً إرسال ملخصها عبر واتساب",
+howRate:"كيف تقيّم الخدمة؟",ratingPlaceholder:"اكتب ملاحظاتك (اختياري)...",
+submitRating:"إرسال التقييم",sendRatingWa:"إرسال النتيجة لواتساب",
+noRatingYet:"لم يتم تسجيل تقييم بعد. اختر النجوم واضغط إرسال التقييم لعرض النتيجة.",
+ratingNote:"ملاحظة: لأن GitHub Pages موقع ثابت (Static)، تُحفظ التقييمات في متصفح الزائر (localStorage) وتظهر فوراً على الصفحة، ولجمع تقييمات جميع الزوار من كل الأجهزة في مكان مركزي يُفضّل ربط نموذج أو قاعدة بيانات.",
+rights:"جميع الحقوق محفوظة.",complaintShort:"الشكاوى",
+chooseRating:"يرجى اختيار عدد النجوم أولاً.",ratingSaved:"تم تسجيل التقييم وظهرت النتيجة!",
+countLabel:"عدد التقييمات",avgLabel:"المتوسط",latestResultLabel:"نتيجة آخر تقييم",
+imageUpdated:"تم تحديث الصورة",imageTooLarge:"حجم الصورة كبير، اختر صورة أصغر",
+noComment:"بدون ملاحظات",waRatingTitle:"تقييم Azzam Mobilya",waRatingScore:"التقييم",waRatingAvg:"المتوسط العام",waRatingNote:"الملاحظات"
+},
+en:{
+pageTitle:"Azzam Mobilya | Cabinets & TV Tables",
+dir:"ltr",navCategories:"Categories",navProducts:"Products",navAbout:"About us",navContact:"Contact",navRating:"Rating",
+heroEyebrow:"Practical storage & living",heroTitle:"Kitchen cabinets, wardrobes, storage cabinets & TV tables",
+heroText:"Specialized selection of kitchen cabinets, wardrobes, general storage cabinets, and TV tables.",
+explore:"Explore products",contactUs:"Contact us",collection:"Our collection",categoriesTitle:"Shop by category",
+categoriesText:"Dedicated categories to organize your home",
+catKitchen:"Kitchen cabinets",catWardrobe:"Wardrobes",catStorage:"Storage cabinets",catTv:"TV tables",
+curated:"Our selection",productsTitle:"Cabinets & TV tables",
+productsText:"Use change photo to preview locally or update image URLs in GitHub",
+changeImage:"Change photo",
+kitchenName:"Modern kitchen cabinets",kitchenDesc:"Practical layout for cookware and daily kitchen essentials.",
+wardrobeName:"Spacious wardrobe",wardrobeDesc:"Well-planned shelves and hanging space for bedrooms.",
+storageName:"Multi-purpose storage cabinet",storageDesc:"Organized storage cabinets for household items and belongings.",
+tvName:"Modern TV table",tvDesc:"Clean design for your TV with drawers and media space.",
+askPrice:"Request a quote",
+imageNote:"Note: Browser-selected photos stay local on your device; to show new photos to everyone on GitHub, add them to your repo and update their paths.",
+ourStory:"Our story",aboutTitle:"Lasting everyday organization",
+aboutText:"Azzam Mobilya offers kitchen cabinets, wardrobes, storage cabinets, and TV units. Based in Ikitelli, we serve all areas of Istanbul.",
+talkToUs:"Talk to us",whyUs:"Why choose us",serviceTitle:"Attention to details",
+quality:"Practical materials",qualityText:"Focus on sturdy finishes and everyday durability.",
+design:"Smart organization",designText:"Designs that make better use of space.",
+support:"Support & complaints",supportText:"Direct channels for inquiries, orders, and complaints.",
+hereForYou:"We are here to help",contactTitle:"Contact & customer service",
+contactText:"Send your request, question, or complaint",
+customerService:"Contact & complaint details",customerText:"Based in Ikitelli, Istanbul, we welcome orders and inquiries from all across Istanbul.",
+emailLabel:"Email:",whatsappLabel:"WhatsApp:",complaintLabel:"Complaints number:",addressLabel:"Address:",addressValue:"Ikitelli, Istanbul, Türkiye",serviceAreaLabel:"Service area:",serviceAreaValue:"All across Istanbul",
+fullName:"Full name",namePlaceholder:"Your name",yourPhone:"Phone number",subject:"Subject",complaintOption:"Complaint",message:"Your message",msgPlaceholder:"Write your order details or note...",
+sendWhatsApp:"Send via WhatsApp",whatsappNote:"Opens WhatsApp directly to +905350723845 with your message.",
+yourOpinion:"Your opinion matters",ratingTitle:"Rate your experience",
+ratingText:"Submitting shows the result right away and lets you send a summary via WhatsApp",
+howRate:"How would you rate our service?",ratingPlaceholder:"Write a comment (optional)...",
+submitRating:"Submit rating",sendRatingWa:"Send result to WhatsApp",
+noRatingYet:"No ratings yet. Select stars and submit to view the result.",
+ratingNote:"Note: Because GitHub Pages is static hosting, ratings are stored in browser localStorage and displayed immediately.",
+rights:"All rights reserved.",complaintShort:"Complaints",chooseRating:"Please select a star rating first.",ratingSaved:"Rating submitted and result displayed!",
+countLabel:"Total ratings",avgLabel:"Average",latestResultLabel:"Latest rating result",
+imageUpdated:"Image updated",imageTooLarge:"Image is too large. Please choose a smaller file.",
+noComment:"No comment",waRatingTitle:"Azzam Mobilya Rating",waRatingScore:"Rating",waRatingAvg:"Overall Average",waRatingNote:"Comment"
+},
+tr:{
+pageTitle:"Azzam Mobilya | Dolaplar ve TV Üniteleri",
+dir:"ltr",navCategories:"Kategoriler",navProducts:"Ürünler",navAbout:"Hakkımızda",navContact:"İletişim",navRating:"Değerlendirme",
+heroEyebrow:"Pratik ve şık depolama",heroTitle:"Mutfak dolapları, gardıroplar, saklama dolapları ve TV üniteleri",
+heroText:"Mutfak dolapları, gardıroplar, çok amaçlı saklama dolapları ve TV ünitelerinde şık ve kullanışlı tasarımlar.",
+explore:"Ürünleri keşfet",contactUs:"Bize ulaşın",collection:"Koleksiyonumuz",categoriesTitle:"Kategoriye göre alışveriş",
+categoriesText:"Evinizi düzenli tutan özel bölümlerimiz",
+catKitchen:"Mutfak dolapları",catWardrobe:"Gardıroplar",catStorage:"Saklama dolapları",catTv:"TV üniteleri",
+curated:"Seçtiklerimiz",productsTitle:"Dolap ve TV ünitesi modelleri",
+productsText:"Görselleri değiştirmek için butonu kullanabilir veya GitHub'da görsel bağlantılarını güncelleyebilirsiniz",
+changeImage:"Görseli değiştir",
+kitchenName:"Modern mutfak dolabı",kitchenDesc:"Mutfak gereçlerini düzenli tutmak için kullanışlı ve dayanıklı tasarım.",
+wardrobeName:"Geniş gardırop",wardrobeDesc:"Yatak odaları için askı ve raf bölmeli düzenli iç tasarım.",
+storageName:"Çok amaçlı saklama dolabı",storageDesc:"Eşyaları ve ev ihtiyaçlarını düzenli saklamak için ideal dolap.",
+tvName:"Modern TV ünitesi",tvDesc:"Televizyon ve medya cihazları için şık ve çekmeceli tasarım.",
+askPrice:"Fiyat teklifi alın",
+imageNote:"Not: Tarayıcıdan değiştirilen görseller yalnızca bu cihazda saklanır; GitHub'da herkesin görmesi için görselleri repoya ekleyip kodda güncelleyin.",
+ourStory:"Hikayemiz",aboutTitle:"Uzun ömürlü düzen",
+aboutText:"Azzam Mobilya olarak mutfak dolapları, gardıroplar, saklama dolapları ve TV üniteleri sunuyoruz. İkitelli merkezimizden İstanbul’un tüm bölgelerine hizmet veriyoruz.",
+talkToUs:"Bizimle konuşun",whyUs:"Neden biz",serviceTitle:"Detaylara önem veren yaklaşım",
+quality:"Dayanıklı malzeme",qualityText:"Kullanışlı menteşe, gövde ve malzeme kalitesi.",
+design:"Akıllı düzen",designText:"Evinizdeki alanı verimli kullanmaya yardımcı tasarımlar.",
+support:"Destek ve şikayet",supportText:"Sipariş, bilgi ve şikayetler için doğrudan iletişim.",
+hereForYou:"Yardımcı olmak için buradayız",contactTitle:"İletişim ve müşteri hizmetleri",
+contactText:"Talebinizi, sorunuzu veya şikayetinizi gönderin",
+customerService:"İletişim ve şikayet bilgileri",customerText:"İkitelli, İstanbul merkezimizden şehrin tüm bölgelerinden sipariş ve taleplerinizi kabul ediyoruz:",
+emailLabel:"E-posta:",whatsappLabel:"WhatsApp:",complaintLabel:"Şikayet hattı:",addressLabel:"Adres:",addressValue:"İkitelli, İstanbul, Türkiye",serviceAreaLabel:"Hizmet bölgesi:",serviceAreaValue:"İstanbul’un tüm bölgeleri",
+fullName:"Ad soyad",namePlaceholder:"Adınız soyadınız",yourPhone:"Telefon numarası",subject:"Konu",complaintOption:"Şikayet",message:"Mesajınız",msgPlaceholder:"Sipariş detaylarınızı veya notunuzu yazın...",
+sendWhatsApp:"WhatsApp ile gönder",whatsappNote:"Hazır mesajla doğrudan +905350723845 WhatsApp hattı açılır.",
+yourOpinion:"Görüşünüz önemli",ratingTitle:"Deneyiminizi değerlendirin",
+ratingText:"Değerlendirmeniz gönderildiğinde sonuç burada görünür ve WhatsApp'a aktarılabilir",
+howRate:"Hizmetimizi nasıl değerlendirirsiniz?",ratingPlaceholder:"Yorumunuzu yazın (isteğe bağlı)...",
+submitRating:"Değerlendirmeyi gönder",sendRatingWa:"Sonucu WhatsApp'a gönder",
+noRatingYet:"Henüz değerlendirme yok. Yıldız seçip göndererek sonucu görün.",
+ratingNote:"Not: GitHub Pages statik barındırma sunduğu için değerlendirmeler tarayıcıda (localStorage) tutulur ve anında ekranda gösterilir.",
+rights:"Tüm hakları saklıdır.",complaintShort:"Şikayet",chooseRating:"Lütfen önce yıldız seçin.",ratingSaved:"Değerlendirmeniz kaydedildi ve sonuç gösterildi!",
+countLabel:"Toplam değerlendirme",avgLabel:"Ortalama",latestResultLabel:"Son değerlendirme sonucu",
+imageUpdated:"Görsel güncellendi",imageTooLarge:"Görsel çok büyük, daha küçük bir dosya seçin",
+noComment:"Yorum yok",waRatingTitle:"Azzam Mobilya Değerlendirme",waRatingScore:"Puan",waRatingAvg:"Genel Ortalama",waRatingNote:"Yorum"
+}
+};
+
+let currentLang="ar",selectedRating=0,latestSubmitted=null;
+const $=id=>document.getElementById(id);
+
+function setLanguage(lang){
+ if(!translations[lang]) lang="ar";
+ currentLang=lang;
+ const t=translations[lang];
+ document.title=t.pageTitle;
+ document.documentElement.lang=lang;
+ document.documentElement.dir=t.dir;
+ $("language").value=lang;
+ document.querySelectorAll("[data-i18n]").forEach(el=>{
+  const key=el.dataset.i18n;
+  if(t[key])el.textContent=t[key];
+ });
+ document.querySelectorAll("[data-placeholder]").forEach(el=>{
+  el.placeholder=t[el.dataset.placeholder]||"";
+ });
+ renderRatingResult();
+ renderReviews();
+}
+
+$("language").addEventListener("change",e=>setLanguage(e.target.value));
+$("menuBtn").addEventListener("click",()=>$("nav").classList.toggle("open"));
+document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>$("nav").classList.remove("open")));
+
+function selectSubject(val){
+ const sel=$("custItem");
+ if(sel && [...sel.options].some(o=>o.value===val)) sel.value=val;
+}
+
+function changeImage(id){$("file-"+id).click()}
+function previewImage(event,id){
+ const file=event.target.files[0];
+ if(!file)return;
+ const reader=new FileReader();
+ reader.onload=()=>{
+  try{
+   localStorage.setItem("azzam_v2_img_"+id,reader.result);
+   $("img-"+id).src=reader.result;
+   if($("cat-img-"+id))$("cat-img-"+id).src=reader.result;
+   showToast(translations[currentLang].imageUpdated);
+  }catch(e){
+   showToast(translations[currentLang].imageTooLarge);
+  }
+ };
+ reader.readAsDataURL(file);
+}
+
+["kitchen","wardrobe","storage","tv"].forEach(id=>{
+ const saved=localStorage.getItem("azzam_v2_img_"+id);
+ if(saved){
+  $("img-"+id).src=saved;
+  if($("cat-img-"+id))$("cat-img-"+id).src=saved;
+ }
+});
+
+function showToast(msg){
+ $("toast").textContent=msg;
+ $("toast").style.display="block";
+ clearTimeout(window._toastTimer);
+ window._toastTimer=setTimeout(()=>$("toast").style.display="none",3200);
+}
+
+$("contactForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const t=translations[currentLang];
+ const name=$("custName").value.trim();
+ const phone=$("custPhone").value.trim();
+ const item=$("custItem").selectedOptions[0].text;
+ const msg=$("custMsg").value.trim();
+ const body=`Azzam Mobilya\n${t.fullName}: ${name}\n${t.yourPhone}: ${phone}\n${t.subject}: ${item}\n${t.message}: ${msg}\nEmail: ${EMAIL_ADDRESS}\nComplaints: ${COMPLAINT_NUMBER}`;
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(body),"_blank");
+});
+
+document.querySelectorAll(".star").forEach(btn=>btn.addEventListener("click",()=>{
+ selectedRating=Number(btn.dataset.value);
+ updateStars();
+}));
+function updateStars(){
+ document.querySelectorAll(".star").forEach(b=>b.classList.toggle("active",Number(b.dataset.value)<=selectedRating));
+}
+
+function getReviews(){
+ return JSON.parse(localStorage.getItem("azzam_v2_reviews")||"[]");
+}
+
+function renderRatingResult(){
+ const t=translations[currentLang];
+ const reviews=getReviews();
+ const count=reviews.length;
+ const avg=count?(reviews.reduce((s,r)=>s+Number(r.rating||0),0)/count).toFixed(1):"0.0";
+ $("avgScore").textContent=`${t.avgLabel}: ${avg} / 5`;
+ $("totalCount").textContent=`${t.countLabel}: ${count}`;
+ const target=latestSubmitted || (count?reviews[0]:null);
+ if(target){
+  $("lastResult").innerHTML=`<strong>${t.latestResultLabel}:</strong> ${"★".repeat(target.rating)}${"☆".repeat(5-target.rating)} (${target.rating}/5)${target.comment?` — ${escapeHtml(target.comment)}`:""}`;
+ }else{
+  $("lastResult").textContent=t.noRatingYet;
+ }
+}
+
+$("submitRating").addEventListener("click",()=>{
+ const t=translations[currentLang];
+ if(!selectedRating){showToast(t.chooseRating);return}
+ const comment=$("ratingComment").value.trim();
+ const entry={rating:selectedRating,comment,date:new Date().toLocaleDateString()};
+ const reviews=getReviews();
+ reviews.unshift(entry);
+ localStorage.setItem("azzam_v2_reviews",JSON.stringify(reviews.slice(0,24)));
+ latestSubmitted=entry;
+ selectedRating=0;
+ $("ratingComment").value="";
+ updateStars();
+ renderRatingResult();
+ renderReviews();
+ showToast(t.ratingSaved);
+});
+
+$("sendRatingWa").addEventListener("click",()=>{
+ const t=translations[currentLang];
+ const reviews=getReviews();
+ if(!reviews.length){showToast(t.chooseRating);return}
+ const latest=reviews[0];
+ const avg=(reviews.reduce((s,r)=>s+Number(r.rating||0),0)/reviews.length).toFixed(1);
+ const text=`${t.waRatingTitle}\n${t.waRatingScore}: ${latest.rating}/5\n${t.waRatingAvg}: ${avg}/5 (${reviews.length})\n${t.waRatingNote}: ${latest.comment||t.noComment}`;
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(text),"_blank");
+});
+
+function renderReviews(){
+ const reviews=getReviews();
+ $("reviews").innerHTML=reviews.slice(0,6).map(r=>`<div class="review"><div class="review-stars">${"★".repeat(r.rating)}${"☆".repeat(5-r.rating)} <span>(${r.rating}/5)</span></div><p>${escapeHtml(r.comment||"")}</p><small>${escapeHtml(r.date)}</small></div>`).join("");
+}
+
+function escapeHtml(value){
+ return String(value).replace(/[&<>"']/g, char => ({
+  "&":"&amp;",
+  "<":"&lt;",
+  ">":"&gt;",
+  '"':"&quot;",
+  "'":"&#39;"
+ })[char]);
+}
+
+$("year").textContent=new Date().getFullYear();
+setLanguage("ar");
+</script>
+</body>
+</html>
